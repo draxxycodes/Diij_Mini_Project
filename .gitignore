@@ -1,0 +1,18 @@
+# Java build artifacts
+*.class
+
+# Build output
+/out/
+
+# Derby database files
+/PriyabrataDB/
+/PriyabrataDB_backup_*/
+/derby.log
+/perf_report.csv
+
+# Tool downloads
+/.tools/
+
+# OS junk
+.DS_Store
+Thumbs.db
